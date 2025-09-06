@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Cart</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Job <span>Passcard</span></div>
+      <nav>
+        <a href="#">ABOUT US</a>
+        <a href="#">PASSCARD</a>
+        <a href="#">PROFILE</a>
+      </nav>
+      <div class="nav-right">
+        <i class="fa fa-search"></i>
+        <i class="fa fa-shopping-cart"></i>
+        <button class="login">LOGIN</button>
+        <button class="signup">SIGN UP</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <h2>My Cart</h2>
+
+      <div class="maincontent">
+        <div class="cart-items">
+          <div class="item-card blue">
+            <div class="item-icon">
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+            <div class="item-details">
+              <img src="./pics/GoogleDocPasscard.png" alt="img" width="50%" />
+              <div class="text-info">
+              <h3>Google Docs</h3> 
+              <p class="item1">Used for business</p>
+            </div>
+            <br>
+              <div class="levels">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <select>
+                  <option>LV 1-3</option>
+                  <option>LV 2-3</option>
+                  <option>LV 3-3</option>
+                </select>
+              </div>
+              <p class="price">THB 150</p>
+            </div>
+          </div>
+
+          <div class="item-card orange">
+            <div class="item-icon">
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+            <div class="item-details">
+              <img src="./pics/GoogleSlidePasscard.png" alt="img" width="50%"/>
+                            <div class="text-info">
+
+              <h3>Google Slides</h3>
+              <p class="item1">Used for business</p>
+              </div>
+              <div class="levels">
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <span class="dot active"></span>
+                <select>
+                  <option>LV 1/4</option>
+                  <option>LV 2/4</option>
+                  <option>LV 3/4</option>
+                  <option>LV 4/4</option>
+                </select>
+              </div>
+              <p class="price">THB 150</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-info">
+          <h3>Order Info</h3>
+          <div class="subtotal">
+            <span>Subtotal</span>
+            <span>THB 300</span>
+          </div>
+
+          <div class="promo">
+            <i class="fa-solid fa-ticket"></i>
+
+            <input type="text" placeholder="Promotion code" />
+            <button class="apply">APPLY</button>
+          </div>
+
+          <div class="total">
+            <span>Total payment</span>
+            <span class="total">THB 300</span>
+          </div>
+
+          <button class="checkout">LOG IN TO CHECKOUT</button>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
